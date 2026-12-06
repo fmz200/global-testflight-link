@@ -17,7 +17,7 @@
 ## 🥤 可用状态 / Available Status
 > 状态可能滞后，建议你点击testflight链接测试可用性。/ The status may lag, so we recommend you click the testflight link to test the availability.
 > 
-> 总数量 / Total：43239。Y：14106，F：421，N：23344，D：5365，U：1。
+> 总数量 / Total：43241。Y：14108，F：421，N：23344，D：5365，U：1。
 * **Y: Yes** - 该App目前接受测试。/ Apps currently accepting new testers.
 * **F: Full** - 该App的测试员已满。/ This beta is full.
 * **N: No** - 该App目前不接受任何新测试员。/ This beta isn't accepting any new testers right now.
